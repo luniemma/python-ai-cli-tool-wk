@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oacli"
+version = "0.1.0"
+description = "A tiny Python CLI for interacting with a local Ollama instance"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name="Your Name"}]
+dependencies = [
+    "click>=8.1.7",
+    "requests>=2.32.3",
+    "rich>=13.7.1"
+]
+
+[project.scripts]
+oacli = "oacli.cli:main"
